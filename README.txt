@@ -10,3 +10,4 @@ BIRTHDAY CARD — глава I
 - script.js — логика диалогов
 - assets/images/trollface.png — пиксельный персонаж
 - assets/audio — сюда позже добавим музыку
+Birthday Quest
