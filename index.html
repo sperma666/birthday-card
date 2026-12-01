@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08050f">
+  <title>Birthday Quest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="screen" id="screen">
+    <div class="stars" aria-hidden="true"></div>
+
+
+<div class="sky-scene" aria-hidden="true">
+
+  <!-- Ночное небо -->
+  <div class="night-glow"></div>
+
+  <!-- Луна -->
+  <div class="moon">
+    <div class="moon-crater crater-one"></div>
+    <div class="moon-crater crater-two"></div>
+    <div class="moon-crater crater-three"></div>
+    <div class="moon-crater crater-four"></div>
+  </div>
+
+  <!-- Облака -->
+  <div class="cloud cloud-one"></div>
+  <div class="cloud cloud-two"></div>
+  <div class="cloud cloud-three"></div>
+  <div class="cloud cloud-four"></div>
+
+  <!-- Звёзды -->
+  <div class="pixel-star star-one"></div>
+  <div class="pixel-star star-two"></div>
+  <div class="pixel-star star-three"></div>
+  <div class="pixel-star star-four"></div>
+  <div class="pixel-star star-five"></div>
+  <div class="pixel-star star-six"></div>
+  <div class="pixel-star star-seven"></div>
+  <div class="pixel-star star-eight"></div>
+
+  <!-- Далёкие горы -->
+  <div class="mountains mountains-far"></div>
+
+  <!-- Ближние горы -->
+  <div class="mountains mountains-near"></div>
+
+  <!-- Замок -->
+  <div class="castle">
+
+    <div class="castle-wall"></div>
+
+    <div class="castle-tower tower-left"></div>
+    <div class="castle-tower tower-right"></div>
+    <div class="castle-tower tower-center"></div>
+
+    <div class="castle-main"></div>
+
+    <div class="castle-window window-one"></div>
+    <div class="castle-window window-two"></div>
+    <div class="castle-window window-three"></div>
+    <div class="castle-window window-four"></div>
+
+    <div class="castle-gate"></div>
+
+  </div>
+
+  <!-- Озеро -->
+  <div class="lake">
+    <div class="lake-moon-reflection"></div>
+    <div class="lake-castle-reflection"></div>
+    <div class="water-line water-one"></div>
+    <div class="water-line water-two"></div>
+    <div class="water-line water-three"></div>
+    <div class="water-line water-four"></div>
+    <div class="water-line water-five"></div>
+  </div>
+
+  <!-- Передний план -->
+  <div class="forest forest-left"></div>
+  <div class="forest forest-right"></div>
+
+  <!-- Берег -->
+  <div class="ground"></div>
+
+</div>
+
+
+
+    <section class="intro-card" id="startScreen">
+      <p class="eyebrow">День рождение "не"грязнульки</p>
+      <h1>Твоё пузатое<br><span>приключение</span></h1>
+      <p class="intro-copy">Нажми на кнопку, ебанный рот.</p>
+      <button id="startButton" class="pixel-button">НАЧАТЬ</button>
+      <p class="sound-note">Музыку добавим позже</p>
+    </section>
+
+    <section class="chapter hidden" id="chapterOne">
+      <p class="chapter-label"> ВАУ, АХУЕТЬ ЭТО ОН</p>
+      <div class="character-stage">
+        <img class="trollface" src="assets/images/trollface.png" alt="Пиксельный Trollface">
+        <span class="spark spark-one">✦</span>
+        <span class="spark spark-two">✧</span>
+      </div>
+      <div class="dialogue" id="dialogue" role="button" tabindex="0" aria-label="Нажми, чтобы продолжить">
+        <p class="speaker">TROLLFACE</p>
+        <p id="dialogueText" class="dialogue-text"></p>
+        <span class="continue-hint" id="continueHint">▼ Нажми, чтобы продолжить</span>
+      </div>
+      <button id="nextChapter" class="pixel-button hidden">ПРОДОЛЖИТЬ</button>
+    </section>
+
+    <section class="chapter-two hidden" id="chapterTwo">
+      <p class="chapter-label">ПОЗДРАВЛЕНИЯ ОТ БРАТКОВ С КИТАЙ ГОРОДА</p>
+      <div class="cast">
+        <div class="cast-member" data-character="goth">
+          <img src="assets/images/goth.png" alt="3goth2002">
+          <span>3goth2002</span>
+        </div>
+        <div class="cast-member" data-character="king">
+          <img src="assets/images/king.png" alt="Королевский XVII">
+          <span>Королевский XVII</span>
+        </div>
+        <div class="cast-member" data-character="pasha">
+          <img src="assets/images/pasha.png" alt="Паша Техник">
+          <span>Паша Техник</span>
+        </div>
+      </div>
+      <div class="dialogue chapter-two-dialogue" id="chapterTwoDialogue" role="button" tabindex="0">
+        <p class="speaker" id="speakerName">3GOTH2002</p>
+        <p id="chapterTwoText" class="dialogue-text"></p>
+        <span class="continue-hint" id="chapterTwoHint">▼ Нажми, чтобы продолжить</span>
+      </div>
+      <button id="toGiftButton" class="pixel-button hidden">К ПОДАРКУ</button>
+    </section>
+        <!-- ГЛАВА III — ПОДАРОК -->
+    <section class="chapter-three hidden" id="chapterThree">
+
+      <p class="chapter-label">ТВОЙ ПОСЛЕДНИЙ СЮРПРИЗ</p>
+
+      <p class="gift-intro" id="giftIntro">
+        Кажется, здесь для тебя кое-что приготовили...
+      </p>
+
+      <button class="gift-chest" id="giftChestButton" aria-label="Открыть подарок">
+        <span class="chest-lid"></span>
+        <span class="chest-body"></span>
+        <span class="chest-lock"></span>
+      </button>
+
+      <p class="gift-hint" id="giftHint">
+        ▼ НАЖМИ НА ПОДАРОК
+      </p>
+
+      <div class="final-message hidden" id="finalMessage">
+        <p class="speaker">ПОЗДРАВЛЯЕМ!</p>
+
+        <h2>С ДНЁМ РОЖДЕНИЯ!</h2>
+
+        <p>
+          Вот и подошло к концу твоё маленькое приключение.
+          Желаем тебе побольше счастливых моментов,
+          ярких впечатлений и исполнения самых заветных желаний!
+        </p>
+
+        <p class="final-signature">
+          С любовью, твои братки ❤️
+        </p>
+      </div>
+
+    </section>
+  </main>
+  <audio id="backgroundMusic" loop preload="metadata">
+  <source src="assets/audio/1music.mp3" type="audio/mpeg">
+</audio>
+  <script src="script.js"></script>
+</body>
+</html>
