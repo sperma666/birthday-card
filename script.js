@@ -208,9 +208,7 @@ function advanceCharacterDialogue() {
 }
 
 nextChapter.addEventListener("click", () => {
-  alert("ОБРАБОТЧИК КНОПКИ РАБОТАЕТ!");
-  console.log("КНОПКА НАЖАТА");
-  console.log("chapterTwo:", chapterTwo);
+
 
   chapterOne.classList.add("hidden");
   chapterTwo.classList.remove("hidden");
